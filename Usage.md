@@ -12,7 +12,7 @@ client = API42::Client.new YOUR_API_TOKEN
 ####Cursus
 
 ```ruby
-#Get all cursus
+# Get all cursus
 client.cursus
 
 # Get one cursus

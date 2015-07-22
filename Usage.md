@@ -69,7 +69,7 @@ client.team TEAM_ID
 # Get one user
 client.user USER_LOGIN
 
-# Get resource for a give user
+# Get resource for a given user
 client.user(USER_LOGIN, resource: RESOURCE_NAME)
 ```
 

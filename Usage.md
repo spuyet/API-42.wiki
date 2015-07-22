@@ -3,7 +3,7 @@
 # Require gem for use it
 require 'API42'
 
-# Initialize the client
+# Initialize the client with your api token or with the API_42_KEY environment variable
 client = API42::Client.new YOUR_API_TOKEN
 ```
 
